@@ -1,6 +1,7 @@
 # Dispersion-Compensation
 # Dispersion Compensation
-
+KEERTHIVASAN A
+212223060124
 ## Objective
 Design and simulate a fiber optic system using dispersion-compensating fiber to reduce chromatic dispersion.
 
@@ -71,8 +72,13 @@ The main physical components of this layout are:
 ## Further Simulation and Analysis
 - Set the DCF length to 0 and run the simulation again.  
 - Record similar measurements for comparison.  
+<img width="693" height="517" alt="image" src="https://github.com/user-attachments/assets/730d6c5a-ae8d-42fc-b6ad-b44cc88f1240" />
+<img width="692" height="519" alt="image" src="https://github.com/user-attachments/assets/67e4b6d4-f0f8-484a-af83-ca80ef498231" />
+<img width="692" height="518" alt="image" src="https://github.com/user-attachments/assets/cd7e6a4b-0d23-4e3e-95b5-e24aec88f091" />
+
+<img width="607" height="847" alt="image" src="https://github.com/user-attachments/assets/9e8e7276-1552-4291-b829-f52e91cc80b0" />
 
 ---
 
 ## Conclusions
-Discuss the effectiveness of dispersion-compensating fiber and the ability of the calculations to engineer a viable system.
+Thus, the dispersion compensation technique using Dispersion Compensating Fiber (DCF) was successfully designed and simulated using OptiPerformer. The DCF was used to compensate for the chromatic dispersion introduced by the standard single-mode transmission fiber at an operating wavelength of 1550 nm. The simulation results showed that pulse broadening was reduced after dispersion compensation, resulting in an improved optical signal waveform and eye diagram. The system performance was evaluated using the received optical power, Q-factor, and bit error rate (BER). By comparing the system with and without DCF, the effectiveness of dispersion compensation in reducing inter-symbol interference (ISI) and improving signal quality was studied. Hence, the simulation verified that properly selecting the transmission fiber and DCF lengths helps achieve a reliable fiber-optic communication system.
